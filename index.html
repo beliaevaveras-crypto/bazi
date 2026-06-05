@@ -1,0 +1,1846 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Голосование за место корпоративного выезда — август 2026</title>
+  <meta
+    name="description"
+    content="Голосование сотрудников за место корпоративного выезда в августе 2026 года: турбазы и гостиница рядом с Саяногорском."
+  />
+
+  <style>
+    :root {
+      --green-deep: #173f2a;
+      --green-forest: #24543a;
+      --green-soft: #dfeadf;
+      --pine: #0f3324;
+      --sand: #d9c7a5;
+      --sand-light: #f4ecd9;
+      --beige: #fbf7ee;
+      --white: #ffffff;
+      --terracotta: #c86b3c;
+      --terracotta-dark: #a74f28;
+      --terracotta-soft: #f4d5c4;
+      --text: #243127;
+      --muted: #647268;
+      --border: rgba(23, 63, 42, 0.14);
+      --shadow-soft: 0 18px 50px rgba(15, 51, 36, 0.12);
+      --shadow-card: 0 14px 34px rgba(15, 51, 36, 0.1);
+      --radius-xl: 28px;
+      --radius-lg: 22px;
+      --radius-md: 16px;
+      --radius-sm: 12px;
+      --container: 1180px;
+      --transition: 220ms ease;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family:
+        Inter,
+        ui-sans-serif,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 10% 12%, rgba(216, 230, 210, 0.9) 0 12%, transparent 34%),
+        radial-gradient(circle at 88% 8%, rgba(217, 199, 165, 0.72) 0 10%, transparent 30%),
+        linear-gradient(180deg, #f8f2e4 0%, #f7f4ea 36%, #eef5eb 100%);
+      line-height: 1.55;
+    }
+
+    body::before,
+    body::after {
+      content: "";
+      position: fixed;
+      z-index: -2;
+      pointer-events: none;
+      border-radius: 999px;
+      filter: blur(2px);
+    }
+
+    body::before {
+      width: 360px;
+      height: 360px;
+      left: -160px;
+      top: 280px;
+      background: rgba(36, 84, 58, 0.12);
+    }
+
+    body::after {
+      width: 420px;
+      height: 420px;
+      right: -180px;
+      bottom: 120px;
+      background: rgba(200, 107, 60, 0.1);
+    }
+
+    a {
+      color: inherit;
+    }
+
+    button,
+    input,
+    textarea,
+    select {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    .page {
+      overflow: hidden;
+    }
+
+    .container {
+      width: min(100% - 32px, var(--container));
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 82px 0;
+    }
+
+    .section--compact {
+      padding: 46px 0;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 999px;
+      color: rgba(255, 255, 255, 0.9);
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 680px;
+      display: flex;
+      align-items: center;
+      padding: 72px 0;
+      color: var(--white);
+      background:
+        linear-gradient(135deg, rgba(15, 51, 36, 0.96), rgba(36, 84, 58, 0.92)),
+        radial-gradient(circle at 78% 28%, rgba(200, 107, 60, 0.45), transparent 32%);
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(135deg, transparent 0 55%, rgba(255, 255, 255, 0.05) 55% 56%, transparent 56%),
+        radial-gradient(circle at 18% 72%, rgba(217, 199, 165, 0.18), transparent 28%),
+        radial-gradient(circle at 76% 76%, rgba(255, 255, 255, 0.12), transparent 30%);
+      opacity: 0.9;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -150px;
+      bottom: -220px;
+      width: 640px;
+      height: 640px;
+      border-radius: 42% 58% 49% 51%;
+      background:
+        linear-gradient(160deg, rgba(255, 255, 255, 0.1), transparent 52%),
+        rgba(255, 255, 255, 0.05);
+      transform: rotate(-12deg);
+    }
+
+    .hero__inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.72fr);
+      gap: 58px;
+      align-items: center;
+    }
+
+    .hero__content {
+      max-width: 780px;
+    }
+
+    .hero h1 {
+      margin: 24px 0 22px;
+      font-size: clamp(2.35rem, 5.3vw, 5.65rem);
+      line-height: 0.98;
+      letter-spacing: -0.06em;
+    }
+
+    .hero__subtitle {
+      max-width: 760px;
+      margin: 0;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: clamp(1rem, 1.5vw, 1.2rem);
+    }
+
+    .hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+      margin-top: 34px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 50px;
+      padding: 14px 22px;
+      border: 0;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 800;
+      transition:
+        transform var(--transition),
+        box-shadow var(--transition),
+        background var(--transition),
+        color var(--transition),
+        border-color var(--transition);
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+    }
+
+    .button:focus-visible {
+      outline: 3px solid rgba(200, 107, 60, 0.4);
+      outline-offset: 3px;
+    }
+
+    .button--primary {
+      color: var(--white);
+      background: var(--terracotta);
+      box-shadow: 0 14px 26px rgba(200, 107, 60, 0.32);
+    }
+
+    .button--primary:hover {
+      background: var(--terracotta-dark);
+    }
+
+    .button--ghost {
+      color: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+    }
+
+    .hero__panel {
+      position: relative;
+      min-height: 440px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 36px;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.08)),
+        rgba(255, 255, 255, 0.08);
+      box-shadow: 0 24px 80px rgba(4, 19, 13, 0.24);
+      backdrop-filter: blur(18px);
+      overflow: hidden;
+    }
+
+    .nature-card {
+      position: absolute;
+      inset: 22px;
+      border-radius: 28px;
+      background:
+        linear-gradient(180deg, rgba(250, 247, 238, 0.96), rgba(244, 236, 217, 0.92));
+      color: var(--text);
+      overflow: hidden;
+    }
+
+    .nature-card::before {
+      content: "";
+      position: absolute;
+      left: -12%;
+      right: -12%;
+      bottom: -16%;
+      height: 56%;
+      border-radius: 50% 50% 0 0;
+      background:
+        linear-gradient(180deg, rgba(36, 84, 58, 0.28), rgba(36, 84, 58, 0.06)),
+        var(--green-soft);
+    }
+
+    .nature-card::after {
+      content: "";
+      position: absolute;
+      left: 9%;
+      top: 11%;
+      width: 78%;
+      height: 36%;
+      border-radius: 42% 58% 46% 54%;
+      background:
+        radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.8), transparent 18%),
+        linear-gradient(135deg, rgba(217, 199, 165, 0.75), rgba(200, 107, 60, 0.22));
+    }
+
+    .nature-card__mountain {
+      position: absolute;
+      left: 50%;
+      top: 33%;
+      width: 88%;
+      height: 42%;
+      transform: translateX(-50%);
+      clip-path: polygon(0 100%, 22% 44%, 35% 72%, 52% 24%, 69% 72%, 82% 48%, 100% 100%);
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.8) 0 14%, rgba(36, 84, 58, 0.72) 14% 100%);
+      opacity: 0.96;
+    }
+
+    .nature-card__river {
+      position: absolute;
+      left: 35%;
+      bottom: -4%;
+      width: 30%;
+      height: 45%;
+      border-radius: 999px 999px 0 0;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.72), rgba(141, 176, 168, 0.58));
+      transform: rotate(8deg);
+    }
+
+    .hero__stats {
+      position: absolute;
+      left: 26px;
+      right: 26px;
+      bottom: 26px;
+      z-index: 3;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .hero-stat {
+      padding: 14px;
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.86);
+      box-shadow: 0 10px 24px rgba(15, 51, 36, 0.1);
+      backdrop-filter: blur(10px);
+    }
+
+    .hero-stat strong {
+      display: block;
+      color: var(--pine);
+      font-size: 1.4rem;
+      line-height: 1.1;
+    }
+
+    .hero-stat span {
+      color: var(--muted);
+      font-size: 0.86rem;
+      font-weight: 650;
+    }
+
+    .section-heading {
+      max-width: 820px;
+      margin-bottom: 34px;
+    }
+
+    .section-kicker {
+      margin: 0 0 8px;
+      color: var(--terracotta);
+      font-weight: 850;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+
+    .section-title {
+      margin: 0;
+      color: var(--pine);
+      font-size: clamp(2rem, 3vw, 3.25rem);
+      line-height: 1.04;
+      letter-spacing: -0.045em;
+    }
+
+    .section-description {
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: 1.06rem;
+    }
+
+    .rules {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(300px, 1.15fr);
+      gap: 30px;
+      align-items: stretch;
+    }
+
+    .rules__intro,
+    .rules__list {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      background: rgba(255, 255, 255, 0.76);
+      box-shadow: var(--shadow-card);
+      backdrop-filter: blur(14px);
+    }
+
+    .rules__intro {
+      position: relative;
+      padding: 30px;
+      overflow: hidden;
+    }
+
+    .rules__intro::after {
+      content: "";
+      position: absolute;
+      right: -58px;
+      bottom: -70px;
+      width: 190px;
+      height: 190px;
+      border-radius: 999px;
+      background: rgba(36, 84, 58, 0.11);
+    }
+
+    .rules__intro h2,
+    .statistics h2 {
+      margin: 0 0 12px;
+      color: var(--pine);
+      font-size: clamp(1.85rem, 2.3vw, 2.7rem);
+      line-height: 1.08;
+      letter-spacing: -0.04em;
+    }
+
+    .rules__intro p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .rules__list {
+      display: grid;
+      gap: 14px;
+      padding: 18px;
+      list-style: none;
+      margin: 0;
+    }
+
+    .rule-item {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 14px;
+      align-items: start;
+      padding: 17px;
+      border-radius: 20px;
+      background: rgba(244, 236, 217, 0.7);
+    }
+
+    .rule-item__icon {
+      display: inline-grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 14px;
+      background: var(--green-deep);
+      color: var(--white);
+      font-size: 1.1rem;
+    }
+
+    .rule-item p {
+      margin: 0;
+      color: var(--text);
+      font-weight: 650;
+    }
+
+    .statistics {
+      border: 1px solid var(--border);
+      border-radius: 34px;
+      padding: 30px;
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(244, 236, 217, 0.82));
+      box-shadow: var(--shadow-soft);
+    }
+
+    .statistics__top {
+      display: grid;
+      grid-template-columns: minmax(170px, 0.36fr) minmax(0, 0.64fr);
+      gap: 18px;
+      margin-top: 22px;
+    }
+
+    .stat-card {
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.78);
+    }
+
+    .stat-card__label {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--muted);
+      font-weight: 750;
+      font-size: 0.88rem;
+    }
+
+    .stat-card__value {
+      display: block;
+      color: var(--pine);
+      font-size: clamp(1.8rem, 3.1vw, 3.2rem);
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: -0.045em;
+    }
+
+    .stat-card__subvalue {
+      display: block;
+      margin-top: 8px;
+      color: var(--text);
+      font-weight: 800;
+    }
+
+    .progress-list {
+      display: grid;
+      gap: 14px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .progress-item {
+      padding: 16px;
+      border: 1px solid rgba(23, 63, 42, 0.1);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.7);
+    }
+
+    .progress-item__head {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 10px;
+      color: var(--pine);
+      font-weight: 850;
+    }
+
+    .progress-item__meta {
+      white-space: nowrap;
+      color: var(--muted);
+      font-weight: 800;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      overflow: hidden;
+      border-radius: 999px;
+      background: rgba(23, 63, 42, 0.1);
+    }
+
+    .progress-fill {
+      width: 0%;
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, var(--green-forest), var(--terracotta));
+      transition: width 420ms ease;
+    }
+
+    .options-header {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      align-items: end;
+      margin-bottom: 34px;
+    }
+
+    .options-header .section-heading {
+      margin-bottom: 0;
+    }
+
+    .vote-note {
+      max-width: 360px;
+      padding: 16px 18px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.72);
+      box-shadow: 0 10px 28px rgba(15, 51, 36, 0.08);
+      font-weight: 650;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .place-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(251, 247, 238, 0.92));
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      transition:
+        transform var(--transition),
+        box-shadow var(--transition),
+        border-color var(--transition),
+        background var(--transition);
+    }
+
+    .place-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 22px 55px rgba(15, 51, 36, 0.16);
+    }
+
+    .place-card.is-selected {
+      border-color: rgba(200, 107, 60, 0.62);
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(244, 236, 217, 0.94));
+      box-shadow: 0 22px 58px rgba(200, 107, 60, 0.18);
+    }
+
+    .place-card.is-leading {
+      border-color: rgba(36, 84, 58, 0.4);
+    }
+
+    .place-card__visual {
+      position: relative;
+      min-height: 145px;
+      background:
+        radial-gradient(circle at 14% 18%, rgba(255, 255, 255, 0.75), transparent 14%),
+        linear-gradient(135deg, var(--green-deep), var(--green-forest));
+      overflow: hidden;
+    }
+
+    .place-card__visual::before {
+      content: "";
+      position: absolute;
+      left: -8%;
+      right: -8%;
+      bottom: -42px;
+      height: 96px;
+      border-radius: 50% 50% 0 0;
+      background: rgba(244, 236, 217, 0.88);
+    }
+
+    .place-card__visual::after {
+      content: "";
+      position: absolute;
+      right: 8%;
+      bottom: 22px;
+      width: 190px;
+      height: 100px;
+      clip-path: polygon(0 100%, 20% 55%, 36% 78%, 55% 30%, 75% 76%, 88% 54%, 100% 100%);
+      background: rgba(255, 255, 255, 0.72);
+      opacity: 0.8;
+    }
+
+    .place-card__top {
+      position: absolute;
+      inset: 18px 18px auto;
+      z-index: 2;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .place-card__number {
+      display: inline-grid;
+      place-items: center;
+      min-width: 42px;
+      height: 42px;
+      padding: 0 12px;
+      border-radius: 15px;
+      color: var(--pine);
+      background: rgba(255, 255, 255, 0.9);
+      font-weight: 900;
+      box-shadow: 0 12px 22px rgba(15, 51, 36, 0.14);
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 32px;
+      padding: 7px 10px;
+      border-radius: 999px;
+      color: var(--pine);
+      background: rgba(255, 255, 255, 0.9);
+      font-size: 0.78rem;
+      font-weight: 850;
+      box-shadow: 0 10px 18px rgba(15, 51, 36, 0.1);
+    }
+
+    .badge--leader {
+      color: var(--white);
+      background: var(--green-deep);
+    }
+
+    .badge--selected {
+      color: var(--white);
+      background: var(--terracotta);
+    }
+
+    .place-card__body {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      padding: 26px;
+    }
+
+    .place-card h3 {
+      margin: 0 0 12px;
+      color: var(--pine);
+      font-size: clamp(1.55rem, 2vw, 2.05rem);
+      line-height: 1.1;
+      letter-spacing: -0.035em;
+    }
+
+    .place-card__description {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .feature-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .feature-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 10px;
+      border: 1px solid rgba(23, 63, 42, 0.1);
+      border-radius: 999px;
+      background: rgba(223, 234, 223, 0.5);
+      color: var(--green-deep);
+      font-size: 0.84rem;
+      font-weight: 800;
+    }
+
+    .card-section {
+      margin-top: 22px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(23, 63, 42, 0.1);
+    }
+
+    .card-section h4 {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0 0 12px;
+      color: var(--pine);
+      font-size: 1rem;
+      line-height: 1.2;
+    }
+
+    .card-section h4 span {
+      display: inline-grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 11px;
+      background: var(--sand-light);
+      font-size: 1rem;
+    }
+
+    .clean-list {
+      display: grid;
+      gap: 9px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .clean-list li {
+      position: relative;
+      padding-left: 24px;
+      color: var(--text);
+      font-weight: 620;
+    }
+
+    .clean-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.72em;
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--terracotta);
+      transform: translateY(-50%);
+    }
+
+    .text-block {
+      margin: 0;
+      color: var(--text);
+      font-weight: 620;
+    }
+
+    .attention {
+      padding: 16px;
+      border: 1px solid rgba(200, 107, 60, 0.22);
+      border-radius: 18px;
+      background: rgba(244, 213, 196, 0.32);
+    }
+
+    .attention h4 span {
+      background: rgba(200, 107, 60, 0.13);
+    }
+
+    .source-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      margin-top: 22px;
+      color: var(--green-deep);
+      font-weight: 850;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
+
+    .source-link:hover {
+      color: var(--terracotta-dark);
+    }
+
+    .vote-area {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 12px;
+      margin-top: auto;
+      padding-top: 24px;
+    }
+
+    .vote-summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 14px;
+      border-radius: 16px;
+      background: rgba(223, 234, 223, 0.54);
+      color: var(--pine);
+      font-weight: 850;
+    }
+
+    .vote-summary small {
+      color: var(--muted);
+      font-weight: 780;
+    }
+
+    .vote-button {
+      width: 100%;
+      min-height: 54px;
+      border: 0;
+      border-radius: 18px;
+      color: var(--white);
+      background: var(--terracotta);
+      font-weight: 900;
+      box-shadow: 0 14px 26px rgba(200, 107, 60, 0.24);
+      transition:
+        transform var(--transition),
+        background var(--transition),
+        box-shadow var(--transition);
+    }
+
+    .vote-button:hover {
+      transform: translateY(-2px);
+      background: var(--terracotta-dark);
+      box-shadow: 0 18px 32px rgba(200, 107, 60, 0.3);
+    }
+
+    .vote-button:focus-visible {
+      outline: 3px solid rgba(200, 107, 60, 0.34);
+      outline-offset: 3px;
+    }
+
+    .vote-button.is-selected {
+      background: var(--green-deep);
+      box-shadow: 0 14px 26px rgba(23, 63, 42, 0.24);
+    }
+
+    .vote-button.is-change {
+      background: var(--green-forest);
+    }
+
+    .vote-button.is-change:hover,
+    .vote-button.is-selected:hover {
+      background: var(--pine);
+    }
+
+    .thanks {
+      position: relative;
+      overflow: hidden;
+      border-radius: 36px;
+      padding: clamp(30px, 6vw, 58px);
+      color: var(--white);
+      background:
+        linear-gradient(135deg, rgba(15, 51, 36, 0.96), rgba(36, 84, 58, 0.94)),
+        radial-gradient(circle at 82% 18%, rgba(200, 107, 60, 0.44), transparent 30%);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .thanks::after {
+      content: "";
+      position: absolute;
+      right: -76px;
+      bottom: -130px;
+      width: 320px;
+      height: 320px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .thanks h2 {
+      position: relative;
+      z-index: 1;
+      max-width: 740px;
+      margin: 0 0 14px;
+      font-size: clamp(2rem, 3vw, 3.35rem);
+      line-height: 1.05;
+      letter-spacing: -0.045em;
+    }
+
+    .thanks p {
+      position: relative;
+      z-index: 1;
+      max-width: 820px;
+      margin: 0;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 1.08rem;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      z-index: 30;
+      width: min(calc(100% - 32px), 520px);
+      padding: 15px 18px;
+      border-radius: 18px;
+      color: var(--white);
+      background: rgba(15, 51, 36, 0.94);
+      box-shadow: 0 18px 42px rgba(15, 51, 36, 0.25);
+      transform: translate(-50%, 22px);
+      opacity: 0;
+      pointer-events: none;
+      transition:
+        opacity 220ms ease,
+        transform 220ms ease;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    .vote-pulse {
+      animation: votePulse 520ms ease;
+    }
+
+    @keyframes votePulse {
+      0% {
+        transform: scale(1);
+      }
+
+      45% {
+        transform: scale(1.018);
+      }
+
+      100% {
+        transform: scale(1);
+      }
+    }
+
+    @media (max-width: 980px) {
+      .hero {
+        min-height: auto;
+      }
+
+      .hero__inner {
+        grid-template-columns: 1fr;
+      }
+
+      .hero__panel {
+        min-height: 360px;
+      }
+
+      .rules,
+      .statistics__top {
+        grid-template-columns: 1fr;
+      }
+
+      .options-header {
+        display: block;
+      }
+
+      .vote-note {
+        max-width: none;
+        margin-top: 18px;
+      }
+
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .container {
+        width: min(100% - 24px, var(--container));
+      }
+
+      .section {
+        padding: 58px 0;
+      }
+
+      .section--compact {
+        padding: 34px 0;
+      }
+
+      .hero {
+        padding: 46px 0;
+      }
+
+      .hero h1 {
+        margin-top: 18px;
+      }
+
+      .hero__actions {
+        align-items: stretch;
+      }
+
+      .button {
+        width: 100%;
+      }
+
+      .hero__panel {
+        min-height: 315px;
+        border-radius: 26px;
+      }
+
+      .nature-card {
+        inset: 14px;
+        border-radius: 22px;
+      }
+
+      .hero__stats {
+        left: 18px;
+        right: 18px;
+        bottom: 18px;
+        grid-template-columns: 1fr;
+      }
+
+      .rules__intro,
+      .statistics,
+      .place-card__body {
+        padding: 22px;
+      }
+
+      .rules__list {
+        padding: 12px;
+      }
+
+      .rule-item {
+        padding: 14px;
+      }
+
+      .progress-item__head {
+        display: grid;
+        gap: 5px;
+      }
+
+      .place-card__visual {
+        min-height: 128px;
+      }
+
+      .place-card__top {
+        inset: 14px 14px auto;
+      }
+
+      .badges {
+        justify-content: flex-end;
+      }
+
+      .badge {
+        font-size: 0.72rem;
+      }
+
+      .toast {
+        bottom: 14px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <div class="eyebrow">🌲 Август 2026 · корпоративный выезд</div>
+
+          <h1>Выбираем место для корпоративного выезда в августе 2026</h1>
+
+          <p class="hero__subtitle">
+            Коллеги, планируем корпоративный выезд на 20 человек с проживанием.
+            Ниже — 5 вариантов рядом с Саяногорском и окрестностями: турбазы и гостиница.
+            Мы сравнили размещение, питание, возможности для общего вечера, летние активности,
+            отзывы и риски. Пожалуйста, выберите вариант, который кажется вам самым комфортным
+            для командного отдыха.
+          </p>
+
+          <div class="hero__actions">
+            <a class="button button--primary" href="#options">Перейти к вариантам</a>
+            <a class="button button--ghost" href="#stats">Смотреть статистику</a>
+          </div>
+        </div>
+
+        <div class="hero__panel" aria-hidden="true">
+          <div class="nature-card">
+            <div class="nature-card__mountain"></div>
+            <div class="nature-card__river"></div>
+          </div>
+
+          <div class="hero__stats">
+            <div class="hero-stat">
+              <strong>5</strong>
+              <span>вариантов размещения</span>
+            </div>
+            <div class="hero-stat">
+              <strong>20</strong>
+              <span>человек с проживанием</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section section--compact" aria-labelledby="rules-title">
+        <div class="container">
+          <div class="rules">
+            <div class="rules__intro">
+              <p class="section-kicker">Правила</p>
+              <h2 id="rules-title">Как голосуем</h2>
+              <p>
+                Голосование помогает выбрать приоритетную площадку для переговоров,
+                уточнения условий и расчёта финальной сметы.
+              </p>
+            </div>
+
+            <ul class="rules__list">
+              <li class="rule-item">
+                <span class="rule-item__icon">✓</span>
+                <p>Голосуем за один вариант.</p>
+              </li>
+
+              <li class="rule-item">
+                <span class="rule-item__icon">🏡</span>
+                <p>
+                  Смотрите не только на красоту места, но и на практические вещи:
+                  где разместить 20 человек, есть ли питание, банкетная зона, баня,
+                  активности и насколько удобно добираться.
+                </p>
+              </li>
+
+              <li class="rule-item">
+                <span class="rule-item__icon">📊</span>
+                <p>
+                  Итоги голосования помогут выбрать приоритетную площадку для переговоров
+                  и расчёта финальной сметы.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--compact" id="stats" aria-labelledby="stats-title">
+        <div class="container">
+          <div class="statistics">
+            <p class="section-kicker">Статистика</p>
+            <h2 id="stats-title">Общие результаты голосования</h2>
+            <p class="section-description">
+              Счётчики обновляются сразу после выбора. Голос можно изменить:
+              предыдущий вариант потеряет 1 голос, новый получит 1 голос.
+            </p>
+
+            <div class="statistics__top">
+              <div class="stat-card">
+                <span class="stat-card__label">Всего голосов</span>
+                <span class="stat-card__value" id="totalVotes">0</span>
+                <span class="stat-card__subvalue" id="selectedStatus">Вы пока не голосовали</span>
+              </div>
+
+              <div class="stat-card">
+                <span class="stat-card__label">Лидирующий вариант</span>
+                <span class="stat-card__value" id="leaderName">Пока нет голосов</span>
+                <span class="stat-card__subvalue" id="leaderDetails">Лидер появится после первого голоса</span>
+              </div>
+            </div>
+
+            <ul class="progress-list" id="progressList" aria-label="Статистика по вариантам"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="options" aria-labelledby="options-title">
+        <div class="container">
+          <div class="options-header">
+            <div class="section-heading">
+              <p class="section-kicker">Варианты</p>
+              <h2 class="section-title" id="options-title">Где можем провести корпоративный выезд</h2>
+              <p class="section-description">
+                Ниже — карточки с описанием, преимуществами, размещением, рисками и ссылками на источники.
+              </p>
+            </div>
+
+            <div class="vote-note">
+              Можно выбрать один вариант. После выбора карточка подсветится, а кнопку можно использовать
+              для изменения голоса.
+            </div>
+          </div>
+
+          <div class="cards-grid" id="placesGrid"></div>
+        </div>
+      </section>
+
+      <section class="section section--compact" aria-labelledby="thanks-title">
+        <div class="container">
+          <div class="thanks">
+            <h2 id="thanks-title">Спасибо за голос!</h2>
+            <p>
+              После завершения голосования мы посмотрим результаты и выберем приоритетную площадку
+              для переговоров, уточнения условий и расчёта финальной сметы.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script>
+    /*
+      ДЕМО-ВЕРСИЯ БЕЗ СЕРВЕРА.
+
+      localStorage хранит голоса только в браузере пользователя.
+      Это удобно для демонстрации интерфейса и логики голосования, но не подходит
+      для финального корпоративного голосования, где нужны общие централизованные результаты.
+
+      Для реального запуска лучше хранить голоса централизованно:
+      Supabase, Firebase или Google Sheets API. В таком варианте localStorage/browser_id
+      можно использовать только как базовую защиту от повторного голосования с одного браузера.
+    */
+
+    "use strict";
+
+    const STORAGE_KEYS = {
+      counts: "corp_retreat_2026_vote_counts",
+      selected: "corp_retreat_2026_selected_option",
+      browserId: "corp_retreat_2026_browser_id"
+    };
+
+    const places = [
+      {
+        id: "soyotka",
+        number: 1,
+        name: "База «Сойотка»",
+        shortName: "Сойотка",
+        description:
+          "Загородная база в горной местности у Саяногорска: деревянные терема, баня, бильярд, теннисный корт, беседки и мангальная зона. По открытым данным заявлена вместимость до 35 мест, но схему расселения 20 человек и банкет нужно подтвердить у администрации.",
+        advantages: [
+          "Природная локация и горный воздух.",
+          "Отдельные дома/терема.",
+          "Баня, бильярд, теннисный корт.",
+          "Мангальная зона и беседки.",
+          "Есть банкетная опция."
+        ],
+        accommodation:
+          "Терем большой на 12 человек — девочки + общий сбор. Терем средний на мальчиков на 4 места и еще один терем малый на 3 места на девочек. Спать в комнатах по 3 человека: двое на двуспальной кровати и один на еврораскладушке.",
+        attention: [
+          "Схему расселения 20 человек и банкет нужно подтвердить у администрации."
+        ],
+        bestFor: "",
+        source: "https://info-borus.ru/terem/",
+        buttonLabel: "Голосовать за Сойотку",
+        featurePills: [
+          { icon: "🏡", text: "Проживание" },
+          { icon: "🧖", text: "Баня" },
+          { icon: "🔥", text: "Мангалы" },
+          { icon: "🎾", text: "Активности" }
+        ]
+      },
+      {
+        id: "rancho19",
+        number: 2,
+        name: "База «Ранчо 19»",
+        shortName: "Ранчо 19",
+        description:
+          "База у реки Уй с кафе, банкетной зоной, баней, беседками и активностями вроде верёвочного парка по отзывам. Для мероприятия место интересное, но публичная вместимость проживания — до 14 мест, поэтому для компании 20 человек вариант рискованный.",
+        advantages: [
+          "Кафе и банкетная площадка.",
+          "Баня, мангал, беседки.",
+          "Река и лесная территория.",
+          "Верёвочный парк/полоса препятствий по отзывам.",
+          "Готовы договориться про привоз еды."
+        ],
+        accommodation:
+          "3 дома разной степени комфорта и благоустройства. Вариант выглядит сильно проще. Ориентировочная цена — около 116 тыс.",
+        attention: [
+          "Публичная вместимость проживания — до 14 мест, поэтому для компании 20 человек вариант рискованный."
+        ],
+        bestFor:
+          "Тем, кто готов рассматривать базу как площадку для активной части, но проживание организовывать отдельно.",
+        source: "https://turbazy.ru/list/respublika_hakasiya/rancho-19.html",
+        buttonLabel: "Голосовать за Ранчо 19",
+        featurePills: [
+          { icon: "🍽️", text: "Кафе" },
+          { icon: "🧖", text: "Баня" },
+          { icon: "🌊", text: "Река" },
+          { icon: "🧗", text: "Активности" },
+          { icon: "⚠️", text: "Риски" }
+        ]
+      },
+      {
+        id: "ochag",
+        number: 3,
+        name: "База «Загородный очаг»",
+        shortName: "Загородный очаг",
+        description:
+          "Коттеджная база в Майне у реки Уй: два коттеджа по 14 мест, баня, мангалы, кафе, банкетный зал и беседки. Для 20 человек выглядит удобно, но перед бронированием нужно проверить официальный статус размещения и доступность коттеджей на август 2026.",
+        advantages: [
+          "Два больших коттеджа, суммарно до 28 мест по открытым данным.",
+          "Кафе и банкетный зал.",
+          "Большая беседка для мероприятий.",
+          "Баня, мангалы, лес, река.",
+          "Хороший формат «все живём рядом»."
+        ],
+        accommodation:
+          "Много домов, стоимость — около 2000 рублей с человека в сутки, но у них занято 21-е число. Эту базу можно брать только в комбинации с первыми сутками в гостинице «Енисей».",
+        attention: [
+          "На агрегаторе есть предупреждение о приостановке размещения информации до классификации.",
+          "В отзывах встречаются проблемы с бронью и заселением.",
+          "Активностей меньше, чем на «Сизинском ключе»."
+        ],
+        bestFor:
+          "Команде, которая хочет коттеджи, баню, общий ужин и спокойный загородный формат.",
+        source: "https://zagorodnaiochag.wixsite.com/mysite-1",
+        buttonLabel: "Голосовать за Загородный очаг",
+        featurePills: [
+          { icon: "🏡", text: "Коттеджи" },
+          { icon: "🍽️", text: "Кафе" },
+          { icon: "🧖", text: "Баня" },
+          { icon: "🌊", text: "Река" },
+          { icon: "⚠️", text: "Риски" }
+        ]
+      },
+      {
+        id: "sizinskiy",
+        number: 4,
+        name: "База «Сизинский ключ»",
+        shortName: "Сизинский ключ",
+        description:
+          "Большая база у леса и горной реки Голубая, в 22 км от Саяногорска. Официально заявлено около 60 мест, номера разной вместимости, баня, фурако, мангальные зоны, беседки, летний батут, крытая беседка с танцполом и банкетный зал. Сильный вариант для активного корпоратива.",
+        advantages: [
+          "Вместимость около 60 человек.",
+          "Подходит для корпоративов и праздников.",
+          "Большая крытая беседка с танцполом на 50 человек.",
+          "Банкетный зал на 30 человек.",
+          "Баня, купель, фурако, мангалы, летние активности."
+        ],
+        accommodation:
+          "6-местный дом — 15000 рублей в сутки. Дом состоит из 2 комнат. В каждой комнате двухъярусная кровать: на первом уровне — двуспальная, на втором — односпальная. В домах есть кухня с полным оснащением, готовить нужно самостоятельно.",
+        attention: [],
+        bestFor:
+          "Тем, кто хочет активный загородный корпоратив с баней, природой, общей площадкой и проживанием всей команды на одной базе.",
+        source: "https://sizaya-baza.ru/",
+        buttonLabel: "Голосовать за Сизинский ключ",
+        featurePills: [
+          { icon: "🏡", text: "60 мест" },
+          { icon: "🧖", text: "Баня" },
+          { icon: "💧", text: "Фурако" },
+          { icon: "🎶", text: "Танцпол" },
+          { icon: "🔥", text: "Мангалы" }
+        ]
+      },
+      {
+        id: "enisey",
+        number: 5,
+        name: "Гостиница «Енисей»",
+        shortName: "Енисей",
+        description:
+          "Городская гостиница в центре Саяногорска: 21 номер, завтрак, парковка, кафе и возможность банкетов. Это самый удобный вариант по дороге и бытовому комфорту, но не турбаза: активную программу придётся организовывать отдельно.",
+        advantages: [
+          "Центр Саяногорска.",
+          "21 номер и разные категории размещения.",
+          "Бесплатный завтрак.",
+          "Кафе для банкетов.",
+          "Удобно для трансфера и выездных экскурсий."
+        ],
+        accommodation:
+          "Номерной фонд большой, цена — около 2000 рублей в сутки с завтраком. Расселиться можно в разных комбинациях. Для общего сбора можно использовать, например, номер «Студия».",
+        attention: [
+          "Нет собственной загородной территории.",
+          "В отзывах встречаются замечания по кондиционерам, шумоизоляции и отсутствию лифта."
+        ],
+        bestFor:
+          "Тем, кому важны отдельные номера, завтрак, городская инфраструктура и минимальные бытовые риски.",
+        source: "https://enisey-hotel.ru/",
+        buttonLabel: "Голосовать за Енисей",
+        featurePills: [
+          { icon: "🏨", text: "Гостиница" },
+          { icon: "🍳", text: "Завтрак" },
+          { icon: "🍽️", text: "Кафе" },
+          { icon: "🚌", text: "Трансфер" },
+          { icon: "⚠️", text: "Риски" }
+        ]
+      }
+    ];
+
+    const placesGrid = document.getElementById("placesGrid");
+    const progressList = document.getElementById("progressList");
+    const totalVotesElement = document.getElementById("totalVotes");
+    const selectedStatusElement = document.getElementById("selectedStatus");
+    const leaderNameElement = document.getElementById("leaderName");
+    const leaderDetailsElement = document.getElementById("leaderDetails");
+    const toastElement = document.getElementById("toast");
+
+    let toastTimer = null;
+
+    init();
+
+    function init() {
+      ensureBrowserId();
+      ensureCounts();
+      render();
+    }
+
+    function ensureBrowserId() {
+      const existingBrowserId = localStorage.getItem(STORAGE_KEYS.browserId);
+
+      if (!existingBrowserId) {
+        const newBrowserId = createBrowserId();
+        localStorage.setItem(STORAGE_KEYS.browserId, newBrowserId);
+      }
+    }
+
+    function createBrowserId() {
+      if (window.crypto && typeof window.crypto.randomUUID === "function") {
+        return window.crypto.randomUUID();
+      }
+
+      return "browser_" + Date.now() + "_" + Math.random().toString(16).slice(2);
+    }
+
+    function ensureCounts() {
+      const storedCounts = localStorage.getItem(STORAGE_KEYS.counts);
+
+      if (!storedCounts) {
+        saveCounts(createEmptyCounts());
+        return;
+      }
+
+      try {
+        const parsedCounts = JSON.parse(storedCounts);
+        const normalizedCounts = createEmptyCounts();
+
+        places.forEach((place) => {
+          const value = Number(parsedCounts[place.id]);
+          normalizedCounts[place.id] = Number.isFinite(value) && value >= 0 ? Math.floor(value) : 0;
+        });
+
+        saveCounts(normalizedCounts);
+      } catch (error) {
+        saveCounts(createEmptyCounts());
+      }
+    }
+
+    function createEmptyCounts() {
+      return places.reduce((accumulator, place) => {
+        accumulator[place.id] = 0;
+        return accumulator;
+      }, {});
+    }
+
+    function getCounts() {
+      try {
+        const parsedCounts = JSON.parse(localStorage.getItem(STORAGE_KEYS.counts));
+        const normalizedCounts = createEmptyCounts();
+
+        places.forEach((place) => {
+          const value = Number(parsedCounts && parsedCounts[place.id]);
+          normalizedCounts[place.id] = Number.isFinite(value) && value >= 0 ? Math.floor(value) : 0;
+        });
+
+        return normalizedCounts;
+      } catch (error) {
+        return createEmptyCounts();
+      }
+    }
+
+    function saveCounts(counts) {
+      localStorage.setItem(STORAGE_KEYS.counts, JSON.stringify(counts));
+    }
+
+    function getSelectedVote() {
+      const selectedId = localStorage.getItem(STORAGE_KEYS.selected);
+      return places.some((place) => place.id === selectedId) ? selectedId : null;
+    }
+
+    function saveSelectedVote(placeId) {
+      localStorage.setItem(STORAGE_KEYS.selected, placeId);
+    }
+
+    function getPlaceById(placeId) {
+      return places.find((place) => place.id === placeId) || null;
+    }
+
+    function getTotalVotes(counts) {
+      return Object.values(counts).reduce((sum, value) => sum + value, 0);
+    }
+
+    function getLeaderIds(counts) {
+      const maxVotes = Math.max(...Object.values(counts));
+
+      if (maxVotes <= 0) {
+        return [];
+      }
+
+      return places
+        .filter((place) => counts[place.id] === maxVotes)
+        .map((place) => place.id);
+    }
+
+    function getPercent(count, total) {
+      if (!total) {
+        return 0;
+      }
+
+      return Math.round((count / total) * 100);
+    }
+
+    function voteFor(placeId) {
+      const selectedVote = getSelectedVote();
+
+      if (selectedVote === placeId) {
+        showToast("Ваш голос уже учтён за этот вариант.");
+        return;
+      }
+
+      const counts = getCounts();
+
+      if (selectedVote && counts[selectedVote] > 0) {
+        counts[selectedVote] = Math.max(0, counts[selectedVote] - 1);
+      }
+
+      counts[placeId] = counts[placeId] + 1;
+
+      saveCounts(counts);
+      saveSelectedVote(placeId);
+
+      render();
+
+      const selectedCard = document.querySelector('[data-place-id="' + placeId + '"]');
+
+      if (selectedCard) {
+        selectedCard.classList.remove("vote-pulse");
+        void selectedCard.offsetWidth;
+        selectedCard.classList.add("vote-pulse");
+      }
+
+      const place = getPlaceById(placeId);
+      showToast("Голос сохранён: " + (place ? place.shortName : "выбранный вариант") + ".");
+    }
+
+    function render() {
+      const counts = getCounts();
+      const selectedVote = getSelectedVote();
+      const totalVotes = getTotalVotes(counts);
+      const leaderIds = getLeaderIds(counts);
+
+      renderStatistics(counts, selectedVote, totalVotes, leaderIds);
+      renderCards(counts, selectedVote, totalVotes, leaderIds);
+    }
+
+    function renderStatistics(counts, selectedVote, totalVotes, leaderIds) {
+      totalVotesElement.textContent = String(totalVotes);
+
+      if (selectedVote) {
+        const selectedPlace = getPlaceById(selectedVote);
+        selectedStatusElement.textContent = selectedPlace
+          ? "Ваш выбор: " + selectedPlace.shortName
+          : "Ваш голос сохранён";
+      } else {
+        selectedStatusElement.textContent = "Вы пока не голосовали";
+      }
+
+      if (!leaderIds.length) {
+        leaderNameElement.textContent = "Пока нет голосов";
+        leaderDetailsElement.textContent = "Лидер появится после первого голоса";
+      } else {
+        const leaderNames = leaderIds
+          .map((id) => getPlaceById(id))
+          .filter(Boolean)
+          .map((place) => place.shortName);
+
+        const leaderVotes = counts[leaderIds[0]];
+        const leaderPercent = getPercent(leaderVotes, totalVotes);
+
+        leaderNameElement.textContent = leaderNames.join(", ");
+        leaderDetailsElement.textContent =
+          leaderIds.length > 1
+            ? "Ничья: " + leaderVotes + " голосов, " + leaderPercent + "%"
+            : leaderVotes + " голосов, " + leaderPercent + "%";
+      }
+
+      progressList.innerHTML = places
+        .map((place) => {
+          const count = counts[place.id];
+          const percent = getPercent(count, totalVotes);
+
+          return (
+            '<li class="progress-item">' +
+              '<div class="progress-item__head">' +
+                '<span>' + escapeHtml(place.shortName) + '</span>' +
+                '<span class="progress-item__meta">' + count + ' голосов · ' + percent + '%</span>' +
+              '</div>' +
+              '<div class="progress-track" aria-hidden="true">' +
+                '<div class="progress-fill" style="width: ' + percent + '%"></div>' +
+              '</div>' +
+            '</li>'
+          );
+        })
+        .join("");
+    }
+
+    function renderCards(counts, selectedVote, totalVotes, leaderIds) {
+      placesGrid.innerHTML = places
+        .map((place) => {
+          const isSelected = selectedVote === place.id;
+          const isLeading = leaderIds.includes(place.id);
+          const voteCount = counts[place.id];
+          const percent = getPercent(voteCount, totalVotes);
+
+          const cardClasses = [
+            "place-card",
+            isSelected ? "is-selected" : "",
+            isLeading ? "is-leading" : ""
+          ]
+            .filter(Boolean)
+            .join(" ");
+
+          const buttonClasses = [
+            "vote-button",
+            isSelected ? "is-selected" : "",
+            selectedVote && !isSelected ? "is-change" : ""
+          ]
+            .filter(Boolean)
+            .join(" ");
+
+          const buttonText = isSelected
+            ? "Вы проголосовали"
+            : selectedVote
+              ? "Изменить голос на «" + place.shortName + "»"
+              : place.buttonLabel;
+
+          return (
+            '<article class="' + cardClasses + '" data-place-id="' + escapeAttribute(place.id) + '">' +
+              '<div class="place-card__visual">' +
+                '<div class="place-card__top">' +
+                  '<span class="place-card__number">' + place.number + '</span>' +
+                  '<div class="badges">' +
+                    (isLeading ? '<span class="badge badge--leader">Сейчас лидирует</span>' : '') +
+                    (isSelected ? '<span class="badge badge--selected">Ваш выбор</span>' : '') +
+                  '</div>' +
+                '</div>' +
+              '</div>' +
+
+              '<div class="place-card__body">' +
+                '<h3>' + escapeHtml(place.name) + '</h3>' +
+                '<p class="place-card__description">' + escapeHtml(place.description) + '</p>' +
+
+                renderFeaturePills(place.featurePills) +
+
+                renderListSection("✨", "Преимущества", place.advantages) +
+
+                renderTextSection("🛏️", "Размещение", place.accommodation) +
+
+                renderAttentionSection(place.attention) +
+
+                renderBestForSection(place.bestFor) +
+
+                '<a class="source-link" href="' + escapeAttribute(place.source) + '" target="_blank" rel="noopener noreferrer">' +
+                  'Источник ↗' +
+                '</a>' +
+
+                '<div class="vote-area">' +
+                  '<div class="vote-summary">' +
+                    '<span>' + voteCount + ' голосов</span>' +
+                    '<small>' + percent + '%</small>' +
+                  '</div>' +
+                  '<button class="' + buttonClasses + '" type="button" data-vote-id="' + escapeAttribute(place.id) + '">' +
+                    escapeHtml(buttonText) +
+                  '</button>' +
+                '</div>' +
+              '</div>' +
+            '</article>'
+          );
+        })
+        .join("");
+
+      const voteButtons = document.querySelectorAll("[data-vote-id]");
+
+      voteButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          voteFor(button.dataset.voteId);
+        });
+      });
+    }
+
+    function renderFeaturePills(featurePills) {
+      if (!featurePills || !featurePills.length) {
+        return "";
+      }
+
+      return (
+        '<ul class="feature-pills" aria-label="Ключевые особенности">' +
+          featurePills
+            .map((feature) => (
+              '<li class="feature-pill">' +
+                '<span aria-hidden="true">' + escapeHtml(feature.icon) + '</span>' +
+                '<span>' + escapeHtml(feature.text) + '</span>' +
+              '</li>'
+            ))
+            .join("") +
+        '</ul>'
+      );
+    }
+
+    function renderListSection(icon, title, items) {
+      if (!items || !items.length) {
+        return "";
+      }
+
+      return (
+        '<section class="card-section">' +
+          '<h4><span aria-hidden="true">' + escapeHtml(icon) + '</span>' + escapeHtml(title) + '</h4>' +
+          '<ul class="clean-list">' +
+            items.map((item) => '<li>' + escapeHtml(item) + '</li>').join("") +
+          '</ul>' +
+        '</section>'
+      );
+    }
+
+    function renderTextSection(icon, title, text) {
+      if (!text) {
+        return "";
+      }
+
+      return (
+        '<section class="card-section">' +
+          '<h4><span aria-hidden="true">' + escapeHtml(icon) + '</span>' + escapeHtml(title) + '</h4>' +
+          '<p class="text-block">' + escapeHtml(text) + '</p>' +
+        '</section>'
+      );
+    }
+
+    function renderAttentionSection(items) {
+      if (!items || !items.length) {
+        return "";
+      }
+
+      return (
+        '<section class="card-section attention">' +
+          '<h4><span aria-hidden="true">⚠️</span>На что обратить внимание</h4>' +
+          '<ul class="clean-list">' +
+            items.map((item) => '<li>' + escapeHtml(item) + '</li>').join("") +
+          '</ul>' +
+        '</section>'
+      );
+    }
+
+    function renderBestForSection(text) {
+      if (!text) {
+        return "";
+      }
+
+      return renderTextSection("👥", "Кому особенно подойдёт", text);
+    }
+
+    function showToast(message) {
+      toastElement.textContent = message;
+      toastElement.classList.add("is-visible");
+
+      if (toastTimer) {
+        window.clearTimeout(toastTimer);
+      }
+
+      toastTimer = window.setTimeout(() => {
+        toastElement.classList.remove("is-visible");
+      }, 2600);
+    }
+
+    function escapeHtml(value) {
+      return String(value)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#039;");
+    }
+
+    function escapeAttribute(value) {
+      return escapeHtml(value);
+    }
+  </script>
+</body>
+</html>
